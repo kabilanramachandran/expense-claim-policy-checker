@@ -1,0 +1,76 @@
+category,employee,claim_amount_aed,category_limit_aed,receipt_attached
+Accommodation,Employee 03,502.86,500,Yes
+Transport,Employee 08,907.96,500,Yes
+Client entertainment,Employee 01,1640.47,1000,Yes
+Meals,Employee 14,7667.36,5000,No
+Accommodation,Employee 21,404.24,500,Yes
+Travel,Employee 14,190.56,250,No
+Meals,Employee 10,8859.32,5000,Yes
+Training,Employee 14,332.67,500,Yes
+Office supplies,Employee 20,3116.65,2000,No
+Office supplies,Employee 12,1989.96,2000,Yes
+Accommodation,Employee 17,361.61,500,Yes
+Meals,Employee 22,3693.25,5000,Yes
+Meals,Employee 23,2809.12,5000,Yes
+Travel,Employee 15,253.4,250,No
+Client entertainment,Employee 05,1898.71,1000,Yes
+Office supplies,Employee 09,1249.42,2000,Yes
+Transport,Employee 09,428.21,500,No
+Transport,Employee 22,241.43,500,Yes
+Meals,Employee 05,6483.28,5000,Yes
+Travel,Employee 11,126.57,250,No
+Travel,Employee 13,321.34,250,No
+Training,Employee 13,594.31,500,Yes
+Accommodation,Employee 06,698.33,500,No
+Accommodation,Employee 12,776.5,500,Yes
+Transport,Employee 07,497.82,500,Yes
+Travel,Employee 04,101.8,250,Yes
+Meals,Employee 25,8623.47,5000,Yes
+Accommodation,Employee 04,342.65,500,Yes
+Accommodation,Employee 01,244.92,500,Yes
+Meals,Employee 22,3171.05,5000,Yes
+Accommodation,Employee 21,246.56,500,Yes
+Travel,Employee 21,85.91,250,Yes
+Meals,Employee 19,8244.33,5000,Yes
+Transport,Employee 05,770.92,500,Yes
+Meals,Employee 09,7486.84,5000,Yes
+Accommodation,Employee 03,349.82,500,Yes
+Travel,Employee 01,163.84,250,No
+Transport,Employee 07,775.15,500,Yes
+Training,Employee 24,587.85,500,Yes
+Training,Employee 25,443.2,500,No
+Travel,Employee 18,376.58,250,Yes
+Travel,Employee 07,139.82,250,Yes
+Training,Employee 18,503.1,500,Yes
+Office supplies,Employee 10,3725.48,2000,Yes
+Transport,Employee 08,871.19,500,No
+Travel,Employee 04,380.81,250,No
+Transport,Employee 16,440.84,500,No
+Accommodation,Employee 06,923.15,500,Yes
+Training,Employee 01,186.21,500,No
+Client entertainment,Employee 08,1058.94,1000,Yes
+Office supplies,Employee 01,3270.96,2000,No
+Office supplies,Employee 25,2402.54,2000,Yes
+Travel,Employee 11,301.61,250,Yes
+Transport,Employee 11,441.49,500,Yes
+Office supplies,Employee 06,3789.71,2000,Yes
+Client entertainment,Employee 25,1505.28,1000,Yes
+Accommodation,Employee 01,481.22,500,No
+Training,Employee 20,644.53,500,Yes
+Client entertainment,Employee 06,1835.91,1000,Yes
+Accommodation,Employee 04,214.82,500,No
+Transport,Employee 04,344.19,500,Yes
+Transport,Employee 18,763.27,500,Yes
+Client entertainment,Employee 12,1738.99,1000,Yes
+Meals,Employee 04,8218.56,5000,Yes
+Travel,Employee 25,314.58,250,Yes
+Office supplies,Employee 09,640.6,2000,No
+Office supplies,Employee 11,3013.49,2000,Yes
+Accommodation,Employee 09,426.53,500,Yes
+Client entertainment,Employee 12,1558.93,1000,No
+Transport,Employee 07,914.87,500,No
+Training,Employee 23,719.93,500,Yes
+Office supplies,Employee 09,3019.51,2000,Yes
+Office supplies,Employee 25,3313.25,2000,No
+Accommodation,Employee 08,552.11,500,Yes
+Client entertainment,Employee 22,1098.05,1000,Yes
